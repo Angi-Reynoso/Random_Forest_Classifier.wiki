@@ -1,4 +1,4 @@
-# Bienvenido a Random Forest Classifier Wiji
+# Bienvenido a Random Forest Classifier Wiki
 ## Índice
 * [Introducción](#introducción)
 * [Descripción](#descripción)  
