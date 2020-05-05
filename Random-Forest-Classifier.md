@@ -1,3 +1,4 @@
+# Bienvenido a Random Forest Classifier Wiji
 ## Índice
 * [Introducción](#introducción)
 * [Descripción](#descripción)  
@@ -9,12 +10,12 @@
 <br>
 
 ## Introducción
-
-
+En Random Forest se ejecutan varios algoritmos de árbol de decisiones en lugar de uno solo. Para clasificar un nuevo objeto basado en atributos, cada árbol de decisión da una clasificación y finalmente la decisión con más “votos” es la predicción del algoritmo. Para regresión, se toma el promedio de las salidas (predicciones) de todos los árboles.
+![](https://miro.medium.com/max/1052/1*VHDtVaDPNepRglIAv72BFg.jpeg)
 <br>
 
 ## Descripción
-
+Random Forest es un método versátil de aprendizaje automático capaz de realizar tanto tareas de regresión como de clasificación. También lleva a cabo métodos de reducción dimensional, trata valores perdidos, valores atípicos y otros pasos esenciales de exploración de datos. 
 
 <br>
 
