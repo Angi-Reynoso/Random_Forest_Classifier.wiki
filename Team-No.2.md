@@ -1,5 +1,5 @@
 <img src="https://github.com/Angi-Reynoso/Random_Forest_Classifier/blob/master/encabezado.png" 
-alt="Title" width="58%">
+alt="Title" width="70%">
 
 &nbsp;
 
