@@ -1,9 +1,9 @@
 ## Índice
-* [Introducción](#introduccion)
-* [Descripción](#descripcion)  
-* [¿Cómo funciona Random Forest Classifier?](#como_funciona_random_forest_classifier)  
-* [Vídeo](#video) 
-* [Ejemplo en Spark Scala](#ejemplo_en_spark_scala)     
+* [Introducción](#introducción)
+* [Descripción](#descripción)  
+* [¿Cómo funciona Random Forest Classifier?](#cómo-funciona-random-forest-classifier)  
+* [Vídeo](#vídeo) 
+* [Ejemplo en Spark Scala](#ejemplo-en-spark-scala)     
 * [Referencias](#referencias)  
 
 <br>
@@ -19,7 +19,7 @@
 <br>
 
 ## ¿Cómo funciona Random Forest Classifier?
-**Paso 1**
+### Paso 1  
 Primero se dividen los datos para los diferentes árboles:
 * El proceso de muestreo de los datos con reemplazo se denomina bootstrap.
 * Un tercio de los datos no se usan para el entrenamiento y pueden ser usados para test.
@@ -29,8 +29,7 @@ Primero se dividen los datos para los diferentes árboles:
 alt="Title" width="70%">
 <br>
 
-**Paso 2**
-<br>
+### Paso 2  
 * Después de dividir los datos se crean los árboles de decisión utilizando los datos previamente divididos, los bootstrap (Training set) con sus OOB (Test set) hasta que cada árbol arroje un resultado.
 * Después los resultados de cada árbol se convierten en un voto, al tener varios votos iguales provenientes de diferentes árboles tendremos nuestra predicción.
 <br>
@@ -63,3 +62,5 @@ alt="Title" width="70%">
 > Classification and regression - Spark 2.4.5 Documentation. (2020). Spark.apache.org. Recuperado 4 Mayo 2020, a partir de http://spark.apache.org/docs/latest/ml-classification-regression.html#random-forest-classifier
 
 > [Presentación en Google Drive](https://docs.google.com/presentation/d/1HcRkAjw0k0L949Ei3qgcIal5DDcmGKJg12dTOfC2YoE/edit?usp=sharing)  
+
+> [Código con Comentarios (Ejemplo Random Forest Classifier)](https://github.com/Angi-Reynoso/Random_Forest_Classifier/wiki/C%C3%B3digo-Comentado)
