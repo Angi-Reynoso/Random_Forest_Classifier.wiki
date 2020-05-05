@@ -11,7 +11,7 @@
 
 ## Introducción
 En Random Forest se ejecutan varios algoritmos de árbol de decisiones en lugar de uno solo. Para clasificar un nuevo objeto basado en atributos, cada árbol de decisión da una clasificación y finalmente la decisión con más “votos” es la predicción del algoritmo. Para regresión, se toma el promedio de las salidas (predicciones) de todos los árboles.
-![](https://miro.medium.com/max/1052/1*VHDtVaDPNepRglIAv72BFg.jpeg)
+![](https://images2.imgbox.com/38/cb/E915UsHK_o.jpeg)
 <br>
 
 ## Descripción
