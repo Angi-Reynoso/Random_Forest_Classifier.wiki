@@ -19,9 +19,25 @@
 <br>
 
 ## ¿Cómo funciona Random Forest Classifier?
-
-
+**Paso 1**
+Primero se dividen los datos para los diferentes árboles:
+* El proceso de muestreo de los datos con reemplazo se denomina bootstrap.
+* Un tercio de los datos no se usan para el entrenamiento y pueden ser usados para test.
+* Este conjunto se denomina out of bag (OOB) samples.
 <br>
+<img src="https://github.com/Angi-Reynoso/Random_Forest_Classifier/blob/master/traningandtest.PNG" 
+alt="Title" width="70%">
+<br>
+
+**Paso 2**
+<br>
+* Después de dividir los datos se crean los árboles de decisión utilizando los datos previamente divididos, los bootstrap (Training set) con sus OOB (Test set) hasta que cada árbol arroje un resultado.
+* Después los resultados de cada árbol se convierten en un voto, al tener varios votos iguales provenientes de diferentes árboles tendremos nuestra predicción.
+<br>
+<img src="https://github.com/Angi-Reynoso/Random_Forest_Classifier/blob/master/diagram.PNG" 
+alt="Title" width="70%">
+
+<br><br>
 
 ## Vídeo
 [StatQuest: Random Forests Part 1 - Building, Using and Evaluating.](https://www.youtube.com/watch?v=J4Wdy0Wc_xQ)  
