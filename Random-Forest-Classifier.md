@@ -40,6 +40,7 @@ alt="Title" width="70%">
 <br><br>
 
 ## Vídeo
+![https://www.youtube.com/watch?v=J4Wdy0Wc_xQ](https://images2.imgbox.com/9e/aa/59B4EUTp_o.png)
 [StatQuest: Random Forests Part 1 - Building, Using and Evaluating.](https://www.youtube.com/watch?v=J4Wdy0Wc_xQ)  
 
 <br>
