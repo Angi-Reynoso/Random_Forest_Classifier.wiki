@@ -49,8 +49,13 @@ alt="Title" width="70%">
 [Código en Documentación de Spark](http://spark.apache.org/docs/latest/ml-classification-regression.html#random-forest-classifier)  
 
 **Ruta en repositorio de Spark Scala**
-* Para Windows: `C:\spark-2.3.4-bin-hadoop2.7\examples\src\main\scala\org\apache\spark\examples\ml\RandomForestClassifierExample.scala`  
-* Para Linux:`/opt/spark/examples/src/main/scala/org/apache/spark/examples/ml/RandomForestClassifierExample.scala`   
+* Para Windows: 
+  * Ejemplo: `C:\spark-2.3.4-bin-hadoop2.7\examples\src\main\scala\org\apache\spark\examples\ml\RandomForestClassifierExample.scala`  
+  * Dataset: `C:\spark-2.3.4-bin-hadoop2.7\data\mllib\sample_libsvm_data.txt`  
+
+* Para Linux: 
+  * Ejemplo: `/opt/spark/examples/src/main/scala/org/apache/spark/examples/ml/RandomForestClassifierExample.scala`  
+  * Dataset: `/opt/spark/data/mllib/sample_libsvm_data.txt`  
 
 <br>
 
