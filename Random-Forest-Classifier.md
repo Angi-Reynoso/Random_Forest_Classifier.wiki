@@ -50,7 +50,7 @@ alt="Title" width="70%">
 
 **Ruta en repositorio de Spark Scala**
 * Para Windows: `C:\spark-2.3.4-bin-hadoop2.7\examples\src\main\scala\org\apache\spark\examples\ml\RandomForestClassifierExample.scala`  
-* Para Linux:   
+* Para Linux:`/opt/spark/examples/src/main/scala/org/apache/spark/examples/ml/RandomForestClassifierExample.scala`   
 
 <br>
 
